@@ -1,0 +1,26 @@
+[
+  {
+    "id": 2,
+    "nombre": "Ver proyectos, no finalizados",
+    "zona": "medio",
+    "descripcion": "En los proyectos no finalizados, comprobar si ya se pueden finalizar."
+  },
+  {
+    "id": 3,
+    "nombre": "llamar a proveedor",
+    "zona": "media",
+    "descripcion": "Llamar al proveedor, y citarme con el, en el caso de tener nuevos productos."
+  },
+  {
+    "nombre": "Ordenador",
+    "zona": "baja",
+    "descripcion": "Cambiar el disco duro a un disco solido",
+    "id": 4
+  },
+  {
+    "nombre": "Ordenar Agenda",
+    "zona": "alta",
+    "descripcion": "Lo primero que hay que hacer es ordenar y priorizar la agenda",
+    "id": 5
+  }
+]

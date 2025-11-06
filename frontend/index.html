@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <title>🦉Listado de Tareas </title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+</head>
+<div class="container">
+<body>
+  <br><br>
+  <h1>Insertar Tareas diarias</h1>
+
+  <br>
+  <br>
+  <!------modal-->
+
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal">
+ Insertar tareas
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Insrtar tareas</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+         <form id="formulario-sendero">
+    <!-- CAMPO: tarea -->
+    <div class="campo">
+      <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        required
+        placeholder="Ejemplo: Viajar a peueblos blanco"
+        maxlength="100">
+    </div>
+
+    <!-- CAMPO: ZONA -->
+    <div class="campo">
+      <input
+        type="text"
+        id="zona"
+        name="zona"
+        required
+        placeholder="Prioridad:media/alta"
+        maxlength="100">
+    </div>
+
+    <!-- CAMPO: DESCRIPCIÓN -->
+    <div class="campoDescripcion">
+      <textarea
+        id="descripcion"
+        name="descripcion"
+        required
+        placeholder="Ejemplo: Utilizar la ruja pueblos blancos, y visitar clientes"
+        maxlength="1200"
+        rows="4"></textarea>
+    </div>
+
+    <!-- BOTONES -->
+    <div class="botones-formulario">
+      <button type="submit" id="btn-guardar">💾</button>
+    
+    </div>
+  </form>
+      </div>
+    </div>
+  </div>
+</div>
+  <!------fin modal -->
+
+  <br>
+  <br>
+  <div class="senderos-lista" id="senderosList"></div>
+   <div class="separador"></div>
+   <div class="separador"></div>
+
+   
+<section class="formulario-seccion">
+  <!-- Título del formulario -->
+  <h2 id="titulo-formulario">Tareas</h2>
+
+  <!-- Formulario de Tareas -->
+ 
+</section>
+
+<!-- SECCIÓN PORTFOLIO - Logros como Full Stack Developer -->
+  <section class="portfolio-showcase">
+    <div class="portfolio-container">
+      <div class="portfolio-header">
+        <h2> Portfolio</h2><hr>
+      </div>
+      
+      <div class="logros-grid">
+        <div class="logro-card frontend">
+          <h3>Frontend Responsivo</h3>
+          <ul>
+            <li>HTML5 semántico y accesible</li>
+            <li>CSS3 con Grid Layout y Flexbox</li>
+            <li>JavaScript ES6+ vanilla</li>
+            <li>Interfaz intuitiva y responsive</li>
+          </ul>
+        </div>
+        
+        <div class="logro-card backend">
+          <h3>Backend Robusto</h3>
+          <ul>
+            <li>API REST con Express.js</li>
+            <li>CRUD completo (Create, Read, Update, Delete)</li>
+            <li>Persistencia de datos en JSON</li>
+            <li>Manejo de errores y validaciones</li>
+          </ul>
+        </div>
+        
+        <div class="logro-card architecture">
+
+          <h3>Arquitectura Limpia</h3>
+          <ul>
+            <li>Separación Frontend/Backend</li>
+            <li>Comunicación por API HTTP</li>
+            <li>Código modular y mantenible</li>
+            <li>Documentación clara y didáctica</li>
+          </ul>
+        </div>
+        
+        <div class="logro-card features">
+          <h3>Funcionalidades Avanzadas</h3>
+          <ul>
+            <li>Formularios dinámicos con validación</li>
+            <li>Edición inline de registros</li>
+            <li>Confirmaciones y feedback visual</li>
+            <li>Scroll automático y UX optimizada</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="tech-stack">
+        <h3>Herramientas Utilizadas</h3>
+        <div class="tech-badges">
+          <span class="tech-badge html">
+            <img src="../public/img/html-logo.png" alt="html">
+          </span>
+          <span class="tech-badge css">
+            <img src="../public/img/css-logo.png" alt="css">
+          </span>
+          <span class="tech-badge js"><img src="../public/img/javascript.png" alt="JavaScript"></span>
+          <span class="tech-badge node"><img src="../public/img/node_js.png" alt="node_js"></span>
+          <span class="tech-badge express"><img src="../public/img/express_js.png" alt="Express"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+ </div>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</body>
+</html>
